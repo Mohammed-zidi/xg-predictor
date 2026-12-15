@@ -1,0 +1,12 @@
+# Lance l'API (port 8000) ET l'application (port 8501) qui l'appelle : docker compose up --build
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+  app:
+    build: .
+    command: streamlit run app.py --server.port 8501 --server.address 0.0.0.0
+    environment:
+      API_URL: http://api:8000
+    ports: ["8501:8501"]
+    depends_on: [api]

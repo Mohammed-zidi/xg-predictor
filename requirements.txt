@@ -1,0 +1,10 @@
+# scikit-learn DOIT avoir la même version qu'à l'entraînement (le modèle est un fichier pickle)
+scikit-learn==1.9.1
+pandas>=2.2
+numpy>=1.26
+joblib>=1.4
+matplotlib>=3.8
+requests>=2.31
+fastapi>=0.110
+uvicorn>=0.29
+streamlit>=1.35

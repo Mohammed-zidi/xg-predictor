@@ -1,0 +1,45 @@
+{
+  "metrics": {
+    "auc_test": 0.8187,
+    "brier_test": 0.0808,
+    "auc_statsbomb_ref": 0.8234,
+    "n_shots": 3200,
+    "goal_rate": 0.1181
+  },
+  "threshold_big_chance": 0.17,
+  "categories": {
+    "body_part": [
+      "Head",
+      "Left Foot",
+      "Other",
+      "Right Foot"
+    ],
+    "shot_type": [
+      "Corner",
+      "Free Kick",
+      "Open Play",
+      "Penalty"
+    ],
+    "technique": [
+      "Backheel",
+      "Diving Header",
+      "Half Volley",
+      "Lob",
+      "Normal",
+      "Overhead Kick",
+      "Volley"
+    ],
+    "play_pattern": [
+      "From Corner",
+      "From Counter",
+      "From Free Kick",
+      "From Goal Kick",
+      "From Keeper",
+      "From Kick Off",
+      "From Throw In",
+      "Other",
+      "Regular Play"
+    ]
+  },
+  "model": "Régression logistique (StatsBomb Open Data, Coupe du monde 2018+2022)"
+}
